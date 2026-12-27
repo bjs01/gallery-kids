@@ -5,7 +5,7 @@
 window.GALLERY_KIDS = {
   phone:     "",   // مثال: "0912345678"
   whatsapp:  "",   // مثال: "218912345678"  (بالرمز الدولي، بدون + أو 00)
-  facebook:  "",   // رابط صفحة الفيسبوك كاملاً
+  facebook:  "https://www.facebook.com/profile.php?id=61598349230701",
   instagram: "",   // اسم الحساب بدون @
   tiktok:    "",   // اسم الحساب بدون @
   email:     "",
