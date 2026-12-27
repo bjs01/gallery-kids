@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>جاليري كيدز — تواصل معنا</title>
-<meta name="description" content="جاليري كيدز — منطقة ألعاب الأطفال في جاليري مول، بن عاشور، طرابلس. تواصل معنا بضغطة واحدة.">
-<meta name="theme-color" content="#FFF8EE">
-<meta property="og:title" content="جاليري كيدز — تواصل معنا">
+<meta name="description" content="جاليري كيدز — منطقة ألعاب الأطفال داخل جاليري مول، بن عاشور، طرابلس. قلعة الثلج، مسبح الكرات، الشاشة التفاعلية ومنطقة الصغار.">
+<meta name="theme-color" content="#FFF9EF">
+<meta property="og:title" content="جاليري كيدز — داخل جاليري مول">
 <meta property="og:description" content="منطقة ألعاب الأطفال في جاليري مول — بن عاشور، طرابلس.">
 <meta property="og:image" content="https://bjs01.github.io/gallery-kids/og.jpg">
 <meta property="og:type" content="website">
@@ -16,91 +16,238 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@600;800&family=Tajawal:wght@500;700&display=swap" rel="stylesheet">
 <style>
-:root{--coral:#FD0C6F;--sun:#FCD404;--sky:#01ABF5;--mint:#5CC503;--grape:#79179B;--blue:#016CE7;--orange:#FD7503;--ink:#2A1458;--cream:#FFF9EF}
+:root{--pink:#FD0C6F;--sun:#FCD404;--sky:#01ABF5;--mint:#5CC503;--grape:#79179B;--blue:#016CE7;--orange:#FD7503;--ink:#2A1458;--cream:#FFF9EF;--muted:#6a6390;--gold:#D9A441;--night:#0E1A3A}
 *{box-sizing:border-box;margin:0;padding:0}
-html,body{min-height:100%}
-body{font-family:"Tajawal",system-ui,sans-serif;background:var(--cream);color:var(--ink);
-  display:flex;justify-content:center;padding:28px 18px calc(28px + env(safe-area-inset-bottom));overflow-x:hidden;position:relative}
-/* playful background */
+html{scroll-behavior:smooth}
+body{font-family:"Tajawal",system-ui,sans-serif;background:var(--cream);color:var(--ink);overflow-x:hidden;
+  padding-bottom:calc(92px + env(safe-area-inset-bottom))}
+h2,h3{font-family:"Baloo Bhaijaan 2",sans-serif;font-weight:800}
+.hide{display:none!important}
+.wrap{position:relative;z-index:1;max-width:520px;margin:0 auto;padding:0 16px}
+
 .bg{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
-.bg i{position:absolute;border-radius:50%;opacity:.9;animation:float 9s ease-in-out infinite}
-.bg i:nth-child(1){width:140px;height:140px;background:var(--sun);top:-40px;left:-40px}
-.bg i:nth-child(2){width:90px;height:90px;background:var(--grape);top:18%;right:-30px;animation-delay:-2s}
-.bg i:nth-child(3){width:180px;height:180px;background:var(--mint);bottom:-70px;right:-50px;animation-delay:-4s}
-.bg i:nth-child(4){width:60px;height:60px;background:var(--coral);bottom:16%;left:-18px;animation-delay:-6s}
-.bg i:nth-child(5){width:26px;height:26px;background:var(--orange);top:40%;left:12%;animation-delay:-3s}
-.bg i:nth-child(6){width:18px;height:18px;background:var(--coral);top:10%;right:22%;animation-delay:-5s}
-.bg i:nth-child(7){width:22px;height:22px;background:var(--sky);bottom:8%;left:38%;animation-delay:-1s}
-@keyframes float{50%{transform:translateY(14px) scale(1.04)}}
-@media (prefers-reduced-motion:reduce){.bg i{animation:none}}
-main{position:relative;z-index:1;width:100%;max-width:440px}
-.card{background:#fff;border-radius:34px;padding:30px 22px 24px;box-shadow:0 18px 50px -18px rgba(43,35,80,.28);
-  border:4px solid #fff;outline:3px dashed rgba(43,35,80,.08);outline-offset:6px}
-.logo{display:block;width:100%;height:auto;margin:0 auto 6px;animation:pop .7s cubic-bezier(.2,1.6,.4,1) both}
-@keyframes pop{from{transform:scale(.6);opacity:0}}
-.tag{font-family:"Baloo Bhaijaan 2",sans-serif;font-weight:600;text-align:center;font-size:19px;color:#6a6390;margin-bottom:22px}
+.bg i{position:absolute;border-radius:50%;animation:float 9s ease-in-out infinite}
+.bg i:nth-child(1){width:150px;height:150px;background:var(--sun);top:-50px;left:-50px}
+.bg i:nth-child(2){width:90px;height:90px;background:var(--grape);top:30%;right:-40px;animation-delay:-2s}
+.bg i:nth-child(3){width:190px;height:190px;background:var(--mint);bottom:-80px;right:-60px;animation-delay:-4s}
+.bg i:nth-child(4){width:64px;height:64px;background:var(--pink);top:62%;left:-22px;animation-delay:-6s}
+.bg i:nth-child(5){width:24px;height:24px;background:var(--orange);top:44%;left:14%;animation-delay:-3s}
+.bg i:nth-child(6){width:18px;height:18px;background:var(--sky);top:12%;right:20%;animation-delay:-5s}
+@keyframes float{50%{transform:translateY(16px) scale(1.05)}}
+
+.hero{padding:26px 0 8px;text-align:center}
+.logo{width:100%;max-width:440px;height:auto;cursor:pointer;animation:pop .8s cubic-bezier(.2,1.6,.4,1) both;-webkit-tap-highlight-color:transparent}
+@keyframes pop{from{transform:scale(.55);opacity:0}}
+.tag{font-family:"Baloo Bhaijaan 2";font-weight:600;font-size:20px;color:var(--muted);margin-top:4px}
+.mallbadge{display:inline-flex;align-items:center;gap:10px;margin-top:14px;padding:6px 6px 6px 18px;border-radius:999px;
+  background:var(--night);color:#F3D58A;text-decoration:none;font-family:"Baloo Bhaijaan 2";font-weight:800;font-size:15px;
+  box-shadow:0 8px 22px -10px rgba(14,26,58,.7);border:2px solid var(--gold);text-align:right;line-height:1.3}
+.mallbadge img{width:40px;height:40px;border-radius:50%}
+.mallbadge small{display:block;font-family:Tajawal;font-weight:500;font-size:12px;color:#c9b585}
+.hint{font-size:13px;color:#a39fbd;margin-top:10px}
+
+.card{background:#fff;border-radius:30px;padding:22px 18px;box-shadow:0 16px 44px -20px rgba(43,35,80,.3);margin-top:18px}
+.sec-h{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.sec-h .em{font-size:28px}
+.sec-h h2{font-size:23px;line-height:1.2}
+.sec-h p{font-size:14px;color:var(--muted)}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,1.3,.4,1)}
+.reveal.in{opacity:1;transform:none}
+
 .btns{display:grid;gap:12px}
-.btn{display:flex;align-items:center;gap:14px;text-decoration:none;color:#fff;border-radius:22px;padding:14px 18px;
-  font-family:"Baloo Bhaijaan 2",sans-serif;font-weight:800;font-size:20px;box-shadow:0 6px 0 rgba(0,0,0,.14);
-  transition:transform .12s, box-shadow .12s;animation:up .5s ease both}
+.btn{display:flex;align-items:center;gap:14px;text-decoration:none;color:#fff;border-radius:22px;padding:13px 16px;
+  font-family:"Baloo Bhaijaan 2";font-weight:800;font-size:20px;box-shadow:0 6px 0 rgba(0,0,0,.14);transition:transform .12s,box-shadow .12s}
 .btn:active{transform:translateY(4px);box-shadow:0 2px 0 rgba(0,0,0,.14)}
-.btn small{display:block;font-family:"Tajawal";font-weight:500;font-size:14px;opacity:.92;direction:ltr;text-align:right}
+.btn small{display:block;font-family:Tajawal;font-weight:500;font-size:14px;opacity:.92;direction:ltr;text-align:right}
 .btn .ic{flex:none;width:46px;height:46px;border-radius:15px;background:rgba(255,255,255,.22);display:grid;place-items:center}
 .btn svg{width:26px;height:26px;fill:#fff}
 .btn .go{margin-inline-start:auto;opacity:.8;font-size:22px}
-@keyframes up{from{transform:translateY(12px);opacity:0}}
-.wa{background:#25B04A} .call{background:var(--coral)} .fb{background:var(--blue)} .ig{background:var(--grape)}
-.tt{background:var(--ink)} .map{background:var(--sun);color:var(--ink)} .map svg{fill:var(--ink)} .mail{background:var(--orange)}
-.info{margin-top:18px;display:grid;gap:10px}
-.row{display:flex;gap:12px;align-items:flex-start;background:var(--cream);border-radius:18px;padding:12px 14px;font-size:16px;font-weight:500;line-height:1.6}
-.row b{font-family:"Baloo Bhaijaan 2";font-weight:800;display:block;font-size:15px;color:#6a6390}
+.wa{background:#25B04A}.call{background:var(--pink)}.fb{background:var(--blue)}.ig{background:var(--grape)}
+.tt{background:var(--ink)}.map{background:var(--sun);color:var(--ink)}.map svg{fill:var(--ink)}.mail{background:var(--orange)}
+.soon{text-align:center;background:var(--cream);border:3px dashed #e8dcc8;border-radius:24px;padding:16px 14px;margin-top:12px}
+.soon h3{font-size:20px}
+.soon p{color:var(--muted);font-size:15px;line-height:1.6}
+.rows{display:grid;gap:10px;margin-top:12px}
+.row{display:flex;gap:12px;align-items:flex-start;background:var(--cream);border-radius:18px;padding:11px 14px;font-size:16px;font-weight:500;line-height:1.6}
+.row b{font-family:"Baloo Bhaijaan 2";font-weight:800;display:block;font-size:14px;color:var(--muted)}
 .row .dot{flex:none;width:12px;height:12px;border-radius:50%;margin-top:7px}
-.soon{text-align:center;background:var(--cream);border:3px dashed #e8dcc8;border-radius:24px;padding:22px 16px}
-.soon h2{font-family:"Baloo Bhaijaan 2";font-weight:800;font-size:22px;margin-bottom:4px}
-.soon p{color:#6a6390;font-size:16px}
-.lost{margin-top:18px;border-radius:24px;padding:16px 16px 16px 14px;background:linear-gradient(135deg,#FFF1D6,#FFE3DF);display:flex;gap:12px;align-items:center}
-.lost .em{font-size:34px;flex:none}
-.lost h3{font-family:"Baloo Bhaijaan 2";font-weight:800;font-size:18px}
-.lost p{font-size:15px;line-height:1.6;color:#5a5380}
-.save{margin-top:16px;width:100%;border:0;cursor:pointer;background:transparent;color:var(--ink);border:3px solid var(--ink);
+.save{margin-top:14px;width:100%;cursor:pointer;background:transparent;color:var(--ink);border:3px solid var(--ink);
   border-radius:20px;padding:12px;font-family:"Baloo Bhaijaan 2";font-weight:800;font-size:18px}
-footer{text-align:center;margin-top:18px;font-size:14px;color:#8d87ad;font-family:"Baloo Bhaijaan 2";font-weight:600}
-.hide{display:none!important}
+
+.photo{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:4/3;background:#dfe9f7}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.spot{position:absolute;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;border:3px solid #fff;cursor:pointer;
+  font:800 16px/26px "Baloo Bhaijaan 2";text-align:center;box-shadow:0 4px 12px rgba(0,0,0,.3);-webkit-tap-highlight-color:transparent;padding:0;transition:transform .2s}
+.spot::after{content:"";position:absolute;inset:-9px;border-radius:50%;border:3px solid currentColor;animation:ring 1.8s ease-out infinite;opacity:0}
+.spot.on{transform:scale(1.25)}
+@keyframes ring{0%{transform:scale(.6);opacity:.9}100%{transform:scale(1.5);opacity:0}}
+.spotinfo{margin-top:12px;border-radius:20px;padding:14px 16px;background:var(--cream);display:flex;gap:12px;align-items:center;min-height:80px;transition:background .3s}
+.spotinfo .em{font-size:36px;flex:none}
+.spotinfo h3{font-size:19px}
+.spotinfo p{font-size:15px;color:var(--muted);line-height:1.5}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.chip{border:0;cursor:pointer;border-radius:999px;padding:7px 13px;font:700 14px Tajawal;background:var(--cream);color:var(--ink)}
+.chip.on{color:#fff}
+
+.feats{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.feat{border-radius:22px;padding:16px 12px;color:#fff;text-align:center;cursor:pointer;user-select:none;-webkit-tap-highlight-color:transparent;perspective:700px;min-height:136px}
+.feat .in{transition:transform .55s cubic-bezier(.2,1.2,.4,1);transform-style:preserve-3d;position:relative;height:100%;min-height:104px}
+.feat.flip .in{transform:rotateY(180deg)}
+.feat .f,.feat .b{backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.feat .b{position:absolute;inset:0;transform:rotateY(180deg);display:flex;align-items:center;justify-content:center;font-size:14.5px;line-height:1.55;font-weight:700}
+.feat .e{font-size:40px;display:block;margin-bottom:4px}
+.feat h3{font-size:17px;line-height:1.3}
+.feat .t{font-size:12px;opacity:.85;margin-top:4px}
+.f1{background:var(--sky)}.f2{background:var(--pink)}.f3{background:var(--grape)}.f4{background:var(--mint)}.f5{background:var(--orange)}.f6{background:var(--blue)}
+
+.game{position:relative;height:300px;border-radius:24px;overflow:hidden;background:linear-gradient(#D7F1FF,#FFF4D6);touch-action:manipulation}
+.game .hud{position:absolute;top:10px;inset-inline:12px;display:flex;justify-content:space-between;font:800 18px "Baloo Bhaijaan 2";z-index:3;pointer-events:none}
+.game .hud span{background:#fff;border-radius:999px;padding:3px 14px;box-shadow:0 3px 0 rgba(0,0,0,.08)}
+.game .start{position:absolute;inset:0;display:grid;place-items:center;z-index:4;background:rgba(255,249,239,.72);text-align:center}
+.game .start button{border:0;cursor:pointer;background:var(--pink);color:#fff;font:800 22px "Baloo Bhaijaan 2";padding:12px 30px;border-radius:999px;box-shadow:0 6px 0 #b30850}
+.game .start p{font-weight:700;margin-top:12px;color:var(--muted)}
+.bal{position:absolute;bottom:-90px;width:58px;height:72px;border-radius:50% 50% 48% 48%;cursor:pointer;z-index:2;
+  box-shadow:inset -8px -10px 0 rgba(0,0,0,.1);-webkit-tap-highlight-color:transparent;border:0;padding:0}
+.bal::before{content:"";position:absolute;top:12px;left:12px;width:12px;height:18px;border-radius:50%;background:rgba(255,255,255,.55)}
+.bal::after{content:"";position:absolute;bottom:-26px;left:50%;width:2px;height:26px;background:rgba(42,20,88,.3)}
+.boom{position:absolute;font:800 22px "Baloo Bhaijaan 2";pointer-events:none;animation:boom .6s ease-out forwards;z-index:3}
+@keyframes boom{to{transform:translateY(-40px) scale(1.4);opacity:0}}
+
+.lost{border-radius:24px;padding:16px;background:linear-gradient(135deg,#FFF1D6,#FFE3DF);display:flex;gap:12px;align-items:center;margin-top:18px}
+.lost .em{font-size:36px;flex:none}
+.lost h3{font-size:18px}
+.lost p{font-size:15px;line-height:1.6;color:#5a5380}
+
+details{background:var(--cream);border-radius:18px;margin-top:10px;overflow:hidden}
+summary{list-style:none;cursor:pointer;padding:14px 16px;font:800 17px "Baloo Bhaijaan 2";display:flex;align-items:center;gap:10px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";margin-inline-start:auto;font-size:24px;color:var(--pink);transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 16px 14px;font-size:15.5px;line-height:1.7;color:#4d4675}
+
+.mall{background:var(--night);color:#fff;border:3px solid var(--gold);padding:0;overflow:hidden}
+.mall .cover{width:100%;height:auto;display:block;aspect-ratio:1568/596;object-fit:cover}
+.mall .body{padding:18px;position:relative}
+.mall .ml{width:78px;height:78px;border-radius:50%;border:3px solid var(--gold);position:absolute;top:-42px;left:18px;background:var(--night)}
+.mall h2{color:#F3D58A;font-size:22px}
+.mall p{color:#d8d4ea;font-size:15.5px;line-height:1.7;margin-top:6px}
+.mall .acts{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+.mall a{flex:1;min-width:140px;text-align:center;text-decoration:none;border-radius:16px;padding:11px;font:800 16px "Baloo Bhaijaan 2"}
+.mall .g1{background:linear-gradient(135deg,#F3D58A,#C8923A);color:var(--night)}
+.mall .g2{border:2px solid var(--gold);color:#F3D58A}
+
+footer{text-align:center;margin:26px 0 10px;font-size:14px;color:#8d87ad;font-family:"Baloo Bhaijaan 2";font-weight:600;line-height:1.8}
+
+.bar{position:fixed;bottom:0;inset-inline:0;z-index:10;padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+  background:rgba(255,249,239,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid #efe4d2}
+.bar .in{max-width:520px;margin:0 auto;display:flex;gap:10px}
+.bar a,.bar button{flex:1;border:0;cursor:pointer;text-decoration:none;text-align:center;border-radius:18px;padding:12px 8px;
+  font:800 16px "Baloo Bhaijaan 2";color:#fff;display:flex;align-items:center;justify-content:center;gap:6px}
+.bar .b-share{background:var(--ink)}
+.toast{position:fixed;bottom:96px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--ink);color:#fff;padding:10px 18px;border-radius:999px;font-weight:700;opacity:0;transition:.3s;z-index:20;pointer-events:none}
+.toast.show{opacity:1;transform:translateX(-50%)}
+canvas#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:30}
+@media (prefers-reduced-motion:reduce){.bg i,.spot::after,.logo{animation:none}.reveal{opacity:1;transform:none;transition:none}}
 </style>
 </head>
 <body>
-<div class="bg" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-<main>
-  <div class="card">
-    <img class="logo" src="logo.webp" srcset="logo.webp 1x, logo@2x.webp 2x" width="640" height="314" alt="جاليري كيدز — Gallery Kids">
-    <p class="tag">عالمٌ من المرح والألوان 🎈 داخل جاليري مول</p>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<canvas id="fx" aria-hidden="true"></canvas>
 
+<div class="wrap">
+  <header class="hero">
+    <img class="logo" id="logo" src="logo.webp" srcset="logo.webp 1x, logo@2x.webp 2x" width="640" height="314" alt="جاليري كيدز — Gallery Kids">
+    <p class="tag">عالمٌ من المرح والألوان 🎈</p>
+    <a class="mallbadge" href="#mall">
+      <img src="mall-logo.webp" width="40" height="40" alt="جاليري مول">
+      <span>داخل جاليري مول<small>بن عاشور · طرابلس</small></span>
+    </a>
+    <p class="hint">اضغط على الشعار 🎉</p>
+  </header>
+
+  <section class="card" id="contact">
+    <div class="sec-h"><span class="em">💬</span><div><h2>تواصل معنا</h2><p>بضغطة واحدة</p></div></div>
     <div class="btns" id="btns"></div>
-
     <div class="soon hide" id="soon">
-      <h2>قريباً جداً 🎈</h2>
-      <p>نجهّز معلومات التواصل الآن، عُد إلينا قريباً.</p>
+      <h3>أرقامنا قريباً جداً 🎈</h3>
+      <p>نجهّز أرقام التواصل الآن. تابعنا على فيسبوك ليصلك كل جديد.</p>
     </div>
+    <div class="rows" id="rows"></div>
+    <button class="save hide" id="save">📇 احفظ رقمنا في جهات الاتصال</button>
+  </section>
 
-    <div class="info" id="info"></div>
+  <div class="lost reveal hide" id="lost">
+    <div class="em">🧒</div>
+    <div>
+      <h3>وجدتَ طفلاً يرتدي سوارنا؟</h3>
+      <p>شكراً لك! ابقَ معه في مكان آمن وتواصل معنا فوراً عبر الأزرار أعلاه.</p>
+    </div>
+  </div>
 
-    <div class="lost hide" id="lost">
-      <div class="em">🧒</div>
-      <div>
-        <h3>وجدتَ طفلاً يرتدي سوارنا؟</h3>
-        <p>شكراً لك! ابقَ معه في مكان آمن وتواصل معنا فوراً عبر الأزرار أعلاه.</p>
+  <section class="card reveal" id="explore">
+    <div class="sec-h"><span class="em">🔍</span><div><h2>اكتشف منطقة اللعب</h2><p>اضغط على النقاط في الصورة</p></div></div>
+    <div class="photo" id="photo">
+      <img src="zone.webp" width="1280" height="960" alt="منطقة ألعاب جاليري كيدز" loading="lazy">
+    </div>
+    <div class="spotinfo" id="spotinfo">
+      <span class="em">👆</span>
+      <div><h3>جولة سريعة</h3><p>اختر نقطة لتعرف ماذا ينتظر أطفالكم</p></div>
+    </div>
+    <div class="chips" id="chips"></div>
+  </section>
+
+  <section class="card reveal">
+    <div class="sec-h"><span class="em">✨</span><div><h2>ماذا يوجد عندنا؟</h2><p>اقلب البطاقة لتعرف أكثر</p></div></div>
+    <div class="feats" id="feats"></div>
+  </section>
+
+  <section class="card reveal">
+    <div class="sec-h"><span class="em">🎈</span><div><h2>لعبة البالونات</h2><p>فرقع أكبر عدد في ٢٠ ثانية!</p></div></div>
+    <div class="game" id="game">
+      <div class="hud"><span>🎈 <b id="score">٠</b></span><span>⏱️ <b id="time">٢٠</b></span></div>
+      <div class="start" id="start"><div><button id="go">ابدأ اللعب</button><p id="best"></p></div></div>
+    </div>
+  </section>
+
+  <section class="card reveal">
+    <div class="sec-h"><span class="em">👨‍👩‍👧</span><div><h2>للأهالي</h2><p>أسئلة نسمعها كثيراً</p></div></div>
+    <details><summary>📍 أين تقع جاليري كيدز؟</summary><p>داخل جاليري مول في بن عاشور، طرابلس. اسأل عنا عند مدخل المول.</p></details>
+    <details><summary>🕒 ما هي أوقات العمل والأسعار؟</summary><p id="faq-hours">نعلن الأوقات والأسعار قريباً على هذه الصفحة وعلى صفحتنا في فيسبوك.</p></details>
+    <details><summary>🧷 ما فائدة السوار الذي يرتديه طفلي؟</summary><p>على السوار رمز QR يفتح هذه الصفحة مباشرة، فيستطيع أي شخص يجد طفلك التواصل معنا بسرعة. لا يحمل السوار أي معلومات شخصية عن الطفل.</p></details>
+    <details><summary>🧦 ماذا أحضر معي؟</summary><p>ننصح بملابس مريحة وجوارب للأطفال، وزجاجة ماء. اسألوا فريقنا عن التعليمات عند الدخول.</p></details>
+    <details><summary>📸 هل يمكنني التصوير؟</summary><p>بالطبع! صوّروا لحظات أطفالكم وشاركونا الصور على صفحتنا في فيسبوك 💛</p></details>
+  </section>
+
+  <section class="card mall reveal" id="mall">
+    <img class="cover" src="mall-cover.webp" width="1568" height="596" alt="جاليري مول — طرابلس" loading="lazy">
+    <div class="body">
+      <img class="ml" src="mall-logo.webp" width="78" height="78" alt="شعار جاليري مول">
+      <h2>نحن في جاليري مول</h2>
+      <p>زوروا جاليري كيدز داخل جاليري مول، بن عاشور، طرابلس. تسوّقوا براحة واتركوا الأطفال يستمتعون في عالمهم الملوّن.</p>
+      <div class="acts">
+        <a class="g1" id="mallmap" target="_blank" rel="noopener">📍 الاتجاهات إلى المول</a>
+        <a class="g2" href="https://www.facebook.com/10005461464564s" target="_blank" rel="noopener">صفحة جاليري مول</a>
       </div>
     </div>
+  </section>
 
-    <button class="save hide" id="save">📇 احفظ رقمنا في جهات الاتصال</button>
-  </div>
-  <footer>جاليري كيدز · Gallery Kids</footer>
-</main>
+  <footer>جاليري كيدز · Gallery Kids<br>داخل جاليري مول — بن عاشور، طرابلس</footer>
+</div>
+
+<nav class="bar"><div class="in" id="bar"></div></nav>
+<div class="toast" id="toast"></div>
 
 <script src="info.js"></script>
 <script>
 (function(){
   var d = window.GALLERY_KIDS || {};
+  var $ = function(id){return document.getElementById(id);};
+  var ar = function(n){return String(n).replace(/\d/g,function(c){return '٠١٢٣٤٥٦٧٨٩'[c];});};
+  var digits = function(s){return String(s).replace(/[^\d]/g,'');};
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var toast = function(t){var e=$('toast');e.textContent=t;e.classList.add('show');clearTimeout(e._t);e._t=setTimeout(function(){e.classList.remove('show');},2200);};
+
+  /* ---------- contact ---------- */
   var I = {
     wa:'<svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg>',
     call:'<svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>',
@@ -110,46 +257,164 @@ footer{text-align:center;margin-top:18px;font-size:14px;color:#8d87ad;font-famil
     map:'<svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>',
     mail:'<svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12c0 1.1.9 2 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>'
   };
-  var digits = function(s){return String(s).replace(/[^\d]/g,'');};
+  var tel = function(s){return 'tel:'+String(s).replace(/[^\d+]/g,'');};
+  var waUrl = d.whatsapp ? 'https://wa.me/'+digits(d.whatsapp)+'?text='+encodeURIComponent('مرحباً جاليري كيدز 👋') : '';
   var list = [];
-  if (d.whatsapp) list.push(['wa','واتساب',d.whatsapp,'https://wa.me/'+digits(d.whatsapp)+'?text='+encodeURIComponent('مرحباً جاليري كيدز 👋')]);
-  if (d.phone)    list.push(['call','اتصل بنا',d.phone,'tel:'+String(d.phone).replace(/[^\d+]/g,'')]);
-  if (d.facebook) list.push(['fb','فيسبوك','Facebook',d.facebook]);
+  if (d.whatsapp) list.push(['wa','واتساب',d.whatsapp,waUrl]);
+  if (d.phone)    list.push(['call','اتصل بنا',d.phone,tel(d.phone)]);
+  if (d.facebook) list.push(['fb','فيسبوك','Gallery Kids',d.facebook]);
   if (d.instagram)list.push(['ig','إنستغرام','@'+d.instagram,'https://instagram.com/'+d.instagram]);
   if (d.tiktok)   list.push(['tt','تيك توك','@'+d.tiktok,'https://www.tiktok.com/@'+d.tiktok]);
   if (d.maps)     list.push(['map','موقعنا على الخريطة','Google Maps',d.maps]);
   if (d.email)    list.push(['mail','البريد الإلكتروني',d.email,'mailto:'+d.email]);
-  var box = document.getElementById('btns');
-  list.forEach(function(b,i){
-    var a = document.createElement('a');
-    a.className='btn '+b[0]; a.href=b[3]; a.style.animationDelay=(i*70)+'ms';
-    if (!/^(tel|mailto):/.test(b[3])) {a.target='_blank'; a.rel='noopener';}
+  var ext = function(a,u){ if(!/^(tel|mailto):/.test(u)){a.target='_blank';a.rel='noopener';} };
+  list.forEach(function(b){
+    var a=document.createElement('a'); a.className='btn '+b[0]; a.href=b[3]; ext(a,b[3]);
     a.innerHTML='<span class="ic">'+I[b[0]]+'</span><span>'+b[1]+'<small></small></span><span class="go">‹</span>';
     a.querySelector('small').textContent=b[2];
-    box.appendChild(a);
+    $('btns').appendChild(a);
   });
-  var info = document.getElementById('info');
-  [['العنوان',d.address,'var(--coral)'],['أوقات العمل',d.hours,'var(--mint)']].forEach(function(r){
+  var hasNumber = !!(d.phone||d.whatsapp);
+  if (!hasNumber) $('soon').classList.remove('hide');
+  [['العنوان',d.address,'var(--pink)'],['أوقات العمل',d.hours,'var(--mint)']].forEach(function(r){
     if(!r[1]) return;
     var el=document.createElement('div'); el.className='row';
     el.innerHTML='<span class="dot" style="background:'+r[2]+'"></span><div><b></b><span class="v"></span></div>';
     el.querySelector('b').textContent=r[0]; el.querySelector('.v').textContent=r[1];
-    info.appendChild(el);
+    $('rows').appendChild(el);
   });
-  if (!list.length) document.getElementById('soon').classList.remove('hide');
-  if (d.lostChildNote && list.length) document.getElementById('lost').classList.remove('hide');
-  if (d.phone || d.whatsapp) {
-    var s = document.getElementById('save'); s.classList.remove('hide');
-    s.onclick = function(){
-      var tel = d.phone || ('+'+digits(d.whatsapp));
-      var v = ['BEGIN:VCARD','VERSION:3.0','FN:Gallery Kids جاليري كيدز','ORG:Gallery Kids','TEL;TYPE=CELL:'+tel];
-      if (d.email) v.push('EMAIL:'+d.email);
-      if (d.address) v.push('ADR:;;'+d.address+';;;;');
+  if (d.hours) $('faq-hours').textContent='أوقات العمل: '+d.hours+'. للأسعار تواصلوا معنا عبر الأزرار أعلى الصفحة.';
+  if (d.lostChildNote && hasNumber) $('lost').classList.remove('hide');
+  if (hasNumber) {
+    var s=$('save'); s.classList.remove('hide');
+    s.onclick=function(){
+      var t=d.phone||('+'+digits(d.whatsapp));
+      var v=['BEGIN:VCARD','VERSION:3.0','FN:Gallery Kids جاليري كيدز','ORG:Gallery Kids','TEL;TYPE=CELL:'+t];
+      if(d.email) v.push('EMAIL:'+d.email);
+      if(d.address) v.push('ADR:;;'+d.address+';;;;');
       v.push('URL:'+location.href.split('#')[0],'END:VCARD');
-      var blob = new Blob([v.join('\r\n')],{type:'text/vcard'});
-      var a = document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='Gallery-Kids.vcf'; a.click();
+      var a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([v.join('\r\n')],{type:'text/vcard'})); a.download='Gallery-Kids.vcf'; a.click();
     };
   }
+  $('mallmap').href = d.maps || 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent('Gallery Mall Ben Ashour Tripoli Libya');
+
+  /* bottom bar: main contact + share */
+  var bar=$('bar');
+  var main = d.whatsapp ? ['واتساب','#25B04A',waUrl] : d.phone ? ['اتصل بنا','var(--pink)',tel(d.phone)] : d.facebook ? ['تابعنا على فيسبوك','var(--blue)',d.facebook] : null;
+  if (main){var a=document.createElement('a');a.textContent=main[0];a.style.background=main[1];a.href=main[2];ext(a,main[2]);bar.appendChild(a);}
+  var sh=document.createElement('button'); sh.className='b-share'; sh.textContent='↗ شارك الصفحة'; bar.appendChild(sh);
+  sh.onclick=function(){
+    var data={title:'جاليري كيدز',text:'منطقة ألعاب جاليري كيدز داخل جاليري مول 🎈',url:location.href.split('#')[0]};
+    if(navigator.share){navigator.share(data).catch(function(){});}
+    else if(navigator.clipboard){navigator.clipboard.writeText(data.url).then(function(){toast('تم نسخ الرابط ✅');});}
+  };
+
+  /* ---------- confetti ---------- */
+  var cv=$('fx'), cx=cv.getContext('2d'), parts=[], running=false;
+  var COLS=['#FD0C6F','#FCD404','#5CC503','#01ABF5','#FD7503','#79179B','#016CE7'];
+  function size(){cv.width=innerWidth*devicePixelRatio;cv.height=innerHeight*devicePixelRatio;cx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);}
+  size(); addEventListener('resize',size);
+  function burst(x,y,n){
+    if(reduce) return;
+    for(var i=0;i<(n||70);i++){var a=Math.random()*Math.PI*2,v=4+Math.random()*7;
+      parts.push({x:x,y:y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-4,r:4+Math.random()*5,c:COLS[i%7],life:70+Math.random()*30,rot:Math.random()*6,sq:Math.random()<.5});}
+    if(!running){running=true;requestAnimationFrame(tick);}
+  }
+  function tick(){
+    cx.clearRect(0,0,innerWidth,innerHeight);
+    parts=parts.filter(function(p){return p.life-->0;});
+    parts.forEach(function(p){p.vy+=.25;p.vx*=.98;p.x+=p.vx;p.y+=p.vy;p.rot+=.15;
+      cx.save();cx.translate(p.x,p.y);cx.rotate(p.rot);cx.globalAlpha=Math.min(1,p.life/30);cx.fillStyle=p.c;
+      if(p.sq)cx.fillRect(-p.r,-p.r/2,p.r*2,p.r);else{cx.beginPath();cx.arc(0,0,p.r/1.4,0,7);cx.fill();}cx.restore();});
+    if(parts.length)requestAnimationFrame(tick);else{running=false;cx.clearRect(0,0,innerWidth,innerHeight);}
+  }
+  $('logo').addEventListener('click',function(e){burst(e.clientX,e.clientY,90);});
+  setTimeout(function(){var r=$('logo').getBoundingClientRect();burst(r.left+r.width/2,r.top+r.height/2,60);},700);
+
+  /* ---------- hotspots on the photo ---------- */
+  var SPOTS=[
+    {x:20,y:48,c:'#01ABF5',e:'🏰',t:'قلعة الثلج',p:'قلعة ملوّنة بنوافذ ومخابئ، يتسلّقها الأطفال ويطلّون منها على المكان.'},
+    {x:30,y:82,c:'#FD0C6F',e:'🔵',t:'مسبح الكرات',p:'آلاف الكرات الملوّنة للقفز والغوص والضحك بلا توقف.'},
+    {x:61,y:57,c:'#79179B',e:'🎮',t:'الشاشة التفاعلية',p:'ألعاب بالضوء والحركة، يلعب الطفل بجسمه كاملاً.'},
+    {x:46,y:46,c:'#FD7503',e:'🧗',t:'ممرات التسلّق',p:'شبكات وممرات علوية آمنة للمغامرين الصغار.'},
+    {x:84,y:72,c:'#5CC503',e:'🧸',t:'ركن الصغار',p:'أرضية ناعمة وألعاب مناسبة للأطفال الأصغر سناً.'}
+  ];
+  var ph=$('photo'), info=$('spotinfo'), btnsS=[], chipsS=[];
+  function pick(i){
+    var s=SPOTS[i];
+    btnsS.forEach(function(b,j){b.classList.toggle('on',i===j);});
+    chipsS.forEach(function(b,j){b.classList.toggle('on',i===j);b.style.background=i===j?SPOTS[j].c:'';});
+    info.style.background=s.c+'22';
+    info.innerHTML='<span class="em"></span><div><h3></h3><p></p></div>';
+    info.querySelector('.em').textContent=s.e; info.querySelector('h3').textContent=s.t; info.querySelector('p').textContent=s.p;
+  }
+  SPOTS.forEach(function(s,i){
+    var b=document.createElement('button'); b.className='spot'; b.style.left=s.x+'%'; b.style.top=s.y+'%'; b.style.background=s.c; b.style.color=s.c;
+    b.innerHTML='<span style="color:#fff">'+ar(i+1)+'</span>'; b.setAttribute('aria-label',s.t);
+    b.onclick=function(){pick(i);}; ph.appendChild(b); btnsS.push(b);
+    var c=document.createElement('button'); c.className='chip'; c.textContent=s.e+' '+s.t; c.onclick=function(){pick(i);}; $('chips').appendChild(c); chipsS.push(c);
+  });
+
+  /* ---------- flip cards ---------- */
+  var FEATS=[
+    ['f1','🏰','قلعة الثلج','مغامرة','تسلّق واستكشف القلعة الزرقاء وابحث عن نوافذها السرية!'],
+    ['f2','🔵','مسبح الكرات','قفز وضحك','غُص بين آلاف الكرات… هل تجد الكرة البيضاء؟'],
+    ['f3','🎮','ألعاب تفاعلية','ضوء وحركة','شاشة كبيرة تتحرك معك، العب بيديك وقدميك.'],
+    ['f4','🛝','زحاليق وتسلّق','نشاط وحركة','ممرات علوية وزحاليق تقوّي الجسم وتبني الثقة.'],
+    ['f5','🧸','ركن الصغار','للأصغر سناً','مساحة ناعمة وهادئة تناسب الصغار.'],
+    ['f6','🧷','سوار ذكي','أمان أكثر','كل طفل يرتدي سواراً عليه رمز QR للتواصل معنا فوراً.']
+  ];
+  FEATS.forEach(function(f){
+    var el=document.createElement('div'); el.className='feat '+f[0]; el.tabIndex=0; el.setAttribute('role','button');
+    el.innerHTML='<div class="in"><div class="f"><span class="e"></span><h3></h3><div class="t"></div></div><div class="b"></div></div>';
+    el.querySelector('.e').textContent=f[1]; el.querySelector('h3').textContent=f[2]; el.querySelector('.t').textContent=f[3]; el.querySelector('.b').textContent=f[4];
+    var t=function(){el.classList.toggle('flip');};
+    el.onclick=t; el.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();t();}};
+    $('feats').appendChild(el);
+  });
+
+  /* ---------- balloon game ---------- */
+  var game=$('game'), score=0, left=20, timer=null, spawner=null, best=0;
+  try{best=+(localStorage.getItem('gk-best')||0);}catch(e){}
+  if(best) $('best').textContent='أفضل نتيجة: '+ar(best)+' 🏆';
+  function spawn(){
+    var b=document.createElement('button'); b.className='bal'; b.setAttribute('aria-label','بالون');
+    var c=COLS[Math.floor(Math.random()*7)]; b.style.background=c; b.style.left=(5+Math.random()*78)+'%';
+    var dur=2600+Math.random()*2200, h=game.clientHeight+180;
+    var anim=b.animate([{transform:'translateY(0)'},{transform:'translate('+(Math.random()*40-20)+'px,-'+h+'px)'}],{duration:dur,easing:'linear'});
+    anim.onfinish=function(){b.remove();};
+    b.addEventListener('pointerdown',function(e){
+      e.preventDefault(); score++; $('score').textContent=ar(score);
+      var r=game.getBoundingClientRect(), br=b.getBoundingClientRect();
+      var p=document.createElement('div'); p.className='boom'; p.textContent='+١'; p.style.color=c;
+      p.style.left=(br.left-r.left+14)+'px'; p.style.top=(br.top-r.top)+'px'; game.appendChild(p); setTimeout(function(){p.remove();},600);
+      burst(br.left+29,br.top+30,14); b.remove();
+      if(navigator.vibrate) navigator.vibrate(15);
+    });
+    game.appendChild(b);
+  }
+  $('go').onclick=function(){
+    score=0;left=20;$('score').textContent='٠';$('time').textContent=ar(20);$('start').classList.add('hide');
+    spawner=setInterval(spawn,520); spawn();
+    timer=setInterval(function(){
+      left--; $('time').textContent=ar(left);
+      if(left<=0){
+        clearInterval(timer);clearInterval(spawner);
+        game.querySelectorAll('.bal').forEach(function(b){b.remove();});
+        var nb=score>best; if(nb){best=score;try{localStorage.setItem('gk-best',best);}catch(e){}}
+        $('best').textContent=(nb?'رقم قياسي جديد! ':'نتيجتك: ')+ar(score)+' 🎈'+(nb?'':' · الأفضل: '+ar(best));
+        $('go').textContent='العب مرة أخرى'; $('start').classList.remove('hide');
+        var r=game.getBoundingClientRect(); burst(r.left+r.width/2,r.top+r.height/2,nb?120:50);
+      }
+    },1000);
+  };
+
+  /* ---------- scroll reveal ---------- */
+  var els=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window && !reduce){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
+    els.forEach(function(e){io.observe(e);});
+  } else els.forEach(function(e){e.classList.add('in');});
 })();
 </script>
 </body>
