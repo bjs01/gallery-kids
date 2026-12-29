@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bjs01.github.io/gallery-kids/sitemap.xml
